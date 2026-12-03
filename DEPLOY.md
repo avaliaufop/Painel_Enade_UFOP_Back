@@ -1,8 +1,43 @@
-# Publicação do Painel Enade (guia para a TI)
+# Publicação do Painel Enade
 
-O Painel Enade é publicado **somente com Docker**: o **site** (`Painel_Enade_UFOP_Front`) e a **API**
-(este repositório) rodam cada um no seu container, na mesma máquina e no mesmo endereço. Não há
-outra forma de publicação suportada (nada de instalar Node ou Nginx na máquina).
+O site está no ar em **https://avaliaufop.github.io**, no **GitHub Pages** (gratuito). Há também um
+segundo caminho, para quem tiver um servidor: **Docker** (a partir da seção "Como funciona").
+
+## GitHub Pages (como está publicado)
+
+O GitHub Pages só serve arquivos: não roda Node. Como o site só **lê** dados (não há login nem nada
+que grave), cada resposta da API é gerada antes, como arquivo:
+
+```
+node scripts/exportar-estatico.js <pasta>
+```
+
+O script abre esta API numa porta local, pede cada rota e grava a resposta (`/enade/ec?ano=2023` vira
+`enade/ec/2023.json`, os downloads viram `download.pdf`) e copia as imagens das questões. Exporta só o
+que a API já mostra: dos exports do Moodle, saem apenas os totais e as médias da rota de desempenho.
+
+Quem faz tudo é o workflow `.github/workflows/pages.yml` do repositório do site
+([avaliaufop/avaliaufop.github.io](https://github.com/avaliaufop/avaliaufop.github.io)): testes, build do
+site, exportação da API para `dist/api`, cópia do `index.html` para `404.html` (para endereços como
+`/dados` abrirem direto) e publicação.
+
+**Quando roda:** a cada envio para a `main` do site, todo dia às 4h (horário de Brasília) e pelo
+botão **Run workflow** em *Actions → Publicar no GitHub Pages*.
+
+**Atualizar os dados:** faça commit e push aqui no back (com os exports do Moodle **já anonimizados**,
+`npm run anonimizar`) e depois clique em **Run workflow** no repositório do site. Sem o clique, os
+dados novos entram na publicação da madrugada.
+
+**Configuração (uma vez só):** no repositório do site, *Settings → Pages → Build and deployment →
+Source: **GitHub Actions***.
+
+**Limites do GitHub Pages:** site de até 1 GB (o painel tem cerca de 60 MB) e 100 GB de tráfego por
+mês.
+
+# Alternativa: servidor próprio com Docker
+
+O **site** (`avaliaufop.github.io`) e a **API** (este repositório) rodam cada um no seu container, na
+mesma máquina e no mesmo endereço (sem instalar Node ou Nginx na máquina).
 
 > **Não testado com Docker em um servidor real.** Teste com `docker compose up --build` e confira a
 > seção 4 antes de contar com ele.
@@ -37,8 +72,8 @@ Na máquina (com o Docker instalado):
 ```bash
 # código dos dois repositórios, lado a lado (o compose do back procura o site em ../front)
 sudo mkdir -p /opt/painel-enade && cd /opt/painel-enade
-git clone https://github.com/LucasECota/Painel_Enade_UFOP_Back.git  back
-git clone https://github.com/LucasECota/Painel_Enade_UFOP_Front.git front
+git clone https://github.com/avaliaufop/Painel_Enade_UFOP_Back.git  back
+git clone https://github.com/avaliaufop/avaliaufop.github.io.git front
 
 cd back
 cp .env.example .env       # depois edite o .env (veja a seção 3)

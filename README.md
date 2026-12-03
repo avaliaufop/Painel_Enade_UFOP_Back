@@ -5,8 +5,10 @@ resultados do INEP e download dos relatórios em PDF.
 
 ## Publicação
 
-A publicação é feita **somente com Docker** (site e API em containers, com `docker compose up -d --build`).
-O guia completo, com o texto de pedido para a TI, está em [DEPLOY.md](DEPLOY.md).
+O site está no ar em [avaliaufop.github.io](https://avaliaufop.github.io), publicado no **GitHub Pages**:
+o script `scripts/exportar-estatico.js` transforma as respostas desta API em arquivos, e o site usa esses
+arquivos no lugar do servidor. Também dá para publicar em um servidor próprio com **Docker**.
+Os dois caminhos estão em [DEPLOY.md](DEPLOY.md).
 
 ## Comandos
 
