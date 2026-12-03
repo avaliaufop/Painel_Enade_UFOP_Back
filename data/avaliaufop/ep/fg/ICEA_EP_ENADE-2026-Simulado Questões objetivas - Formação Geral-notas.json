@@ -49,6 +49,54 @@
       "q4250": "2,50"
     },
     {
+      "aluno": "69837164e67161e5",
+      "estado": "Finalizada",
+      "iniciadoem": "28 novembro 2026  17:03 PM",
+      "completo": "28 novembro 2026  17:40 PM",
+      "tempoutilizado": "36 minutos 26 segundos",
+      "avaliar1000": "7,50",
+      "q1250": "2,50",
+      "q2250": "0,00",
+      "q3250": "2,50",
+      "q4250": "2,50"
+    },
+    {
+      "aluno": "69837164e67161e5",
+      "estado": "Finalizada",
+      "iniciadoem": "28 novembro 2026  20:49 PM",
+      "completo": "28 novembro 2026  20:54 PM",
+      "tempoutilizado": "5 minutos 16 segundos",
+      "avaliar1000": "7,50",
+      "q1250": "2,50",
+      "q2250": "2,50",
+      "q3250": "2,50",
+      "q4250": "0,00"
+    },
+    {
+      "aluno": "fe612649a176376a",
+      "estado": "Finalizada",
+      "iniciadoem": "29 novembro 2026  01:09 AM",
+      "completo": "29 novembro 2026  01:11 AM",
+      "tempoutilizado": "2 minutos 20 segundos",
+      "avaliar1000": "10,00",
+      "q1250": "2,50",
+      "q2250": "2,50",
+      "q3250": "2,50",
+      "q4250": "2,50"
+    },
+    {
+      "aluno": "69837164e67161e5",
+      "estado": "Finalizada",
+      "iniciadoem": "29 novembro 2026  09:40 AM",
+      "completo": "29 novembro 2026  09:47 AM",
+      "tempoutilizado": "7 minutos 7 segundos",
+      "avaliar1000": "5,00",
+      "q1250": "2,50",
+      "q2250": "0,00",
+      "q3250": "2,50",
+      "q4250": "0,00"
+    },
+    {
       "sobrenome": "Média geral",
       "nome": "",
       "endereodee-mail": "",
@@ -56,11 +104,11 @@
       "iniciadoem": "",
       "completo": "",
       "tempoutilizado": "",
-      "avaliar1000": "6,88",
+      "avaliar1000": "7,19",
       "q1250": "2,50",
-      "q2250": "1,88",
-      "q3250": "0,63",
-      "q4250": "1,88"
+      "q2250": "1,56",
+      "q3250": "1,56",
+      "q4250": "1,56"
     }
   ]
 ]

@@ -141,6 +141,48 @@
       "q6167": "1,67"
     },
     {
+      "aluno": "f767d137f902596b",
+      "estado": "Finalizada",
+      "iniciadoem": "27 novembro 2026  09:04 AM",
+      "completo": "27 novembro 2026  09:51 AM",
+      "tempoutilizado": "47 minutos 33 segundos",
+      "avaliar1000": "3,33",
+      "q1167": "1,67",
+      "q2167": "0,00",
+      "q3167": "0,00",
+      "q4167": "1,67",
+      "q5167": "0,00",
+      "q6167": "0,00"
+    },
+    {
+      "aluno": "f767d137f902596b",
+      "estado": "Finalizada",
+      "iniciadoem": "27 novembro 2026  09:54 AM",
+      "completo": "27 novembro 2026  10:21 AM",
+      "tempoutilizado": "26 minutos 46 segundos",
+      "avaliar1000": "5,00",
+      "q1167": "1,67",
+      "q2167": "0,00",
+      "q3167": "0,00",
+      "q4167": "0,00",
+      "q5167": "1,67",
+      "q6167": "1,67"
+    },
+    {
+      "aluno": "7d1a853e2b267c7a",
+      "estado": "Finalizada",
+      "iniciadoem": "28 novembro 2026  23:16 PM",
+      "completo": "28 novembro 2026  23:29 PM",
+      "tempoutilizado": "13 minutos 10 segundos",
+      "avaliar1000": "6,67",
+      "q1167": "1,67",
+      "q2167": "1,67",
+      "q3167": "1,67",
+      "q4167": "0,00",
+      "q5167": "1,67",
+      "q6167": "0,00"
+    },
+    {
       "sobrenome": "Média geral",
       "nome": "",
       "endereodee-mail": "",
@@ -148,13 +190,13 @@
       "iniciadoem": "",
       "completo": "",
       "tempoutilizado": "",
-      "avaliar1000": "7,17",
-      "q1167": "1,00",
-      "q2167": "1,17",
-      "q3167": "1,33",
-      "q4167": "1,17",
-      "q5167": "1,17",
-      "q6167": "1,33"
+      "avaliar1000": "6,67",
+      "q1167": "1,15",
+      "q2167": "1,03",
+      "q3167": "1,15",
+      "q4167": "1,03",
+      "q5167": "1,15",
+      "q6167": "1,15"
     }
   ]
 ]

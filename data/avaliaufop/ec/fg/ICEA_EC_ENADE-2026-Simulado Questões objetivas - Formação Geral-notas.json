@@ -86,15 +86,39 @@
     },
     {
       "aluno": "f23c1a54011047b8",
-      "estado": "Em progresso",
+      "estado": "Finalizada",
       "iniciadoem": "23 novembro 2026  23:09 PM",
-      "completo": "-",
-      "tempoutilizado": "-",
-      "avaliar1000": "-",
-      "q1250": "-",
-      "q2250": "-",
-      "q3250": "-",
-      "q4250": "-"
+      "completo": "29 novembro 2026  05:36 AM",
+      "tempoutilizado": "5 dias 6 horas",
+      "avaliar1000": "7,50",
+      "q1250": "2,50",
+      "q2250": "2,50",
+      "q3250": "0,00",
+      "q4250": "2,50"
+    },
+    {
+      "aluno": "5df2ac918e2de9a7",
+      "estado": "Finalizada",
+      "iniciadoem": "28 novembro 2026  21:06 PM",
+      "completo": "28 novembro 2026  21:21 PM",
+      "tempoutilizado": "15 minutos 30 segundos",
+      "avaliar1000": "5,00",
+      "q1250": "2,50",
+      "q2250": "0,00",
+      "q3250": "2,50",
+      "q4250": "0,00"
+    },
+    {
+      "aluno": "4f7b154ce7316278",
+      "estado": "Finalizada",
+      "iniciadoem": "28 novembro 2026  21:26 PM",
+      "completo": "28 novembro 2026  21:32 PM",
+      "tempoutilizado": "5 minutos 23 segundos",
+      "avaliar1000": "10,00",
+      "q1250": "2,50",
+      "q2250": "2,50",
+      "q3250": "2,50",
+      "q4250": "2,50"
     },
     {
       "sobrenome": "Média geral",
@@ -104,11 +128,11 @@
       "iniciadoem": "",
       "completo": "",
       "tempoutilizado": "",
-      "avaliar1000": "6,79",
-      "q1250": "1,79",
-      "q2250": "1,43",
-      "q3250": "1,79",
-      "q4250": "1,79"
+      "avaliar1000": "7,00",
+      "q1250": "2,00",
+      "q2250": "1,50",
+      "q3250": "1,75",
+      "q4250": "1,75"
     }
   ]
 ]
